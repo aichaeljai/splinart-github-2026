@@ -15,3 +15,4 @@ jobs:
         with:
           environments: test
       - run: pixi run -e test test
+# Fin du fichier CI
