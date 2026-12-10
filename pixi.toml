@@ -27,6 +27,13 @@ configure_test = "cmake -G Ninja -S . -B .build -DBUILD_TESTS=ON -DCMAKE_BUILD_T
 build_test = { depends-on = ["configure_test", "build_ninja"] }
 test = { cmd = ".build/tests/test_splinart", depends-on = ["build_test"] }
 
+[feature.clang.dependencies]
+clangxx = "*"
+
+[feature.clang.activation.env]
+CXX = "clang++"
+
 [environments]
 default = { solve-group = "default" }
 test = { features = ["test"], solve-group = "default" }
+test-clang = { features = ["test", "clang"] }
