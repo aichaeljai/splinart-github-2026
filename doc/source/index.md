@@ -13,3 +13,5 @@ api/index.md
 ```
 
 test
+
+Cette documentation est construite automatiquement avec Github Actions
