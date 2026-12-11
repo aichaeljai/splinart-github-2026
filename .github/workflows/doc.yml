@@ -2,9 +2,12 @@ name: Documentation
 
 on:
   pull_request:
-    branches: [main]
+    branches:
+      - main
   push:
-    branches: [main]
+    branches:
+      - main
+  workflow_dispatch:
 
 concurrency:
   group: pages-${{ github.ref }}
